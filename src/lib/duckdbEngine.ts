@@ -41,14 +41,15 @@ class VajraDuckDbEngine {
 
     this.initPromise = (async () => {
       try {
+        const baseHref = new URL(import.meta.env.BASE_URL, window.location.href).href;
         const bundles: duckdb.DuckDBBundles = {
           mvp: {
-            mainModule: `${window.location.origin}/duckdb/duckdb-mvp.wasm`,
-            mainWorker: `${window.location.origin}/duckdb/duckdb-browser-mvp.worker.js`,
+            mainModule: new URL('duckdb/duckdb-mvp.wasm', baseHref).href,
+            mainWorker: new URL('duckdb/duckdb-browser-mvp.worker.js', baseHref).href,
           },
           eh: {
-            mainModule: `${window.location.origin}/duckdb/duckdb-eh.wasm`,
-            mainWorker: `${window.location.origin}/duckdb/duckdb-browser-eh.worker.js`,
+            mainModule: new URL('duckdb/duckdb-eh.wasm', baseHref).href,
+            mainWorker: new URL('duckdb/duckdb-browser-eh.worker.js', baseHref).href,
           },
         };
 

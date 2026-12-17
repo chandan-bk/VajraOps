@@ -1,5 +1,5 @@
 const CACHE_NAME = 'vajraops-corridor-v2';
-const APP_SHELL = ['/', '/index.html'];
+const APP_SHELL = ['./', './index.html'];
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
@@ -49,7 +49,7 @@ self.addEventListener('fetch', (event) => {
         })
         .catch(async () => {
           const cached = await caches.match(event.request);
-          return cached || (await caches.match('/index.html')) || Response.error();
+          return cached || (await caches.match('./index.html')) || Response.error();
         })
     );
     return;
