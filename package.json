@@ -1,0 +1,39 @@
+{
+  "name": "vajraops",
+  "version": "1.0.0",
+  "description": "VajraOps - Resilient Offline-First Corridor Command & Tactical Logistics Platform (ANVESH Hackathon, PESCE Mandya)",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "vajraops",
+    "anvesh",
+    "pesce-mandya",
+    "offline-first",
+    "duckdb-wasm",
+    "acoustic-modem"
+  ],
+  "author": "DOT Club, CSE Data Science, PESCE Mandya",
+  "license": "MIT",
+  "dependencies": {
+    "@duckdb/duckdb-wasm": "^1.33.1-dev57.0",
+    "leaflet": "^1.9.4",
+    "lucide-react": "^1.92.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/leaflet": "^1.9.23",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.4"
+  }
+}
